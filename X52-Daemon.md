@@ -77,11 +77,8 @@ x52d_msgbuffer * x52d_create_msgbuffer();
 // Push set led message into message buffer
 int x52d_set_led_state(x52d_msgbuffer *, libx52_led_id, libx52_led_state);
 
-// Create bulk message buffer
-x52d_msgbuffer * x52d_start_bulk_message();
-
-// Finalize bulk message
-int x52d_finalize_bulk_message(x52d_msgbuffer *);
+// Push clock format message into message buffer
+int x52d_set_clock_format(x52d_msgbuffer *, libx52_clock_id, libx52_clock_format);
 
 // Send message to server. Buffer is no longer valid for application use.
 int x52d_send_msg(x52d_connection *, x52d_msgbuffer *);
