@@ -4,7 +4,7 @@ to axis/buttons for the Saitek X52.
 > **Note:** I am not sure that the button indices match with real hardware. The
 > indices are guessed by comparing the Test screen printed in the manuals for
 > both the X52 and X52 Pro, and my own
-> [documentation](x52pro_controller_map.md).  I also looked at the [source code
+> [documentation](../X52pro-Controller-Map).  I also looked at the [source code
 > of this project](https://github.com/xythobuz/Saitek-X52-PPM) to figure out
 > possible mappings. Given that the above project only uses PID 0x0255, it is
 > entirely possible that the report format for the X52 with PID 0x075c is
