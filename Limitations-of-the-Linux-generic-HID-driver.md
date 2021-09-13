@@ -2,7 +2,7 @@ This page documents some of the limitations of the generic HID driver in Linux.
 
 # Mouse stick does not work as expected
 
-On Linux kernel 5.4 (and multiple earlier kernels), the HID driver does not correctly map the mouse stick Y axis. Only the mouse stick X axis is mapped to an event, and as a result, the `jstest` and `evtest` applications don't see an event where the mouse stick Y axis changes.
+On Linux kernel 5.4 (and multiple earlier kernels), the HID driver does not correctly map the mouse stick Y axis. Only the mouse stick X axis is mapped to an event, and as a result, the `jstest` and `evtest` applications don't see an event where the mouse stick Y axis changes. This is not an issue on more recent kernels (5.9 and newer)
 
 # Mouse motion is not available
 
